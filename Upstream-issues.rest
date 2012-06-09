@@ -12,4 +12,4 @@ https://github.com/divio/django-cms/issues/1221
 
 https://github.com/divio/django-cms/issues/1133: Create testcase
 
-https://github.com/divio/django-cms/issues/1125: Create testcase
+https://github.com/divio/django-cms/issues/1125: Create testcase (actually https://github.com/divio/django-cms/issues/1087). Waiting for develop to settle to test again
