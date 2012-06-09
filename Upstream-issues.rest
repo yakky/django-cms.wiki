@@ -6,6 +6,10 @@ https://github.com/divio/django-cms/issues/1166: Multiple patches submitted. Fro
 
 https://github.com/divio/django-cms/issues/1179: Patch submitted (trivial)
 
-TODO
-====
+Whishlist
+=========
 https://github.com/divio/django-cms/issues/1221
+
+https://github.com/divio/django-cms/issues/1133: Create testcase
+
+https://github.com/divio/django-cms/issues/1125: Create testcase
