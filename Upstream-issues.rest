@@ -4,6 +4,8 @@ https://github.com/divio/django-cms/issues/1223: Patch submitted (trivial)
 
 https://github.com/divio/django-cms/issues/1166: Multiple patches submitted. Frontend work needed
 
+https://github.com/divio/django-cms/issues/1146: Patch reworked
+
 https://github.com/divio/django-cms/issues/1179: Patch submitted (trivial)
 
 Whishlist
