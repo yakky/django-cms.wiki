@@ -1,3 +1,18 @@
+# 2.3.1 Issues
+
+https://github.com/divio/django-cms/pull/1081: Tests needed
+
+https://github.com/divio/django-cms/pull/1100: ping
+
+https://github.com/divio/django-cms/issues/1103: Ping + Test needed (I guess)
+
+https://github.com/divio/django-cms/pull/1112: Watch closely. Maybe test reworking needed
+
+https://github.com/divio/django-cms/issues/1120: Review needed for #1128 ? (Whoa ehm, nice code...)
+
+https://github.com/divio/django-cms/pull/1125: Test needed
+
+
 This is a cursory analysis of old issues (marked with milestone "someday")
 
 # Old / Can't reproduce / Already fixed
@@ -34,5 +49,4 @@ https://github.com/divio/django-cms/issues/952
 https://github.com/divio/django-cms/issues/966: likely to be supersed if/when MultilingualURLMiddleware will be replaced by core i18npatterns
 
 https://github.com/divio/django-cms/issues/967: ping
-
 
