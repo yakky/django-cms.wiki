@@ -77,9 +77,11 @@ https://github.com/divio/django-cms/issues/449: PR by @yakky
 https://github.com/divio/django-cms/issues/972: PR by @yakky
 
 **WTF?**
+
 https://github.com/divio/django-cms/issues/418
 
 **Others**
+
 https://github.com/divio/django-cms/issues/462: Should be simple to code, but huge migration issues
 
 https://github.com/divio/django-cms/issues/691: retesting needed
@@ -87,6 +89,7 @@ https://github.com/divio/django-cms/issues/691: retesting needed
 https://github.com/divio/django-cms/issues/770: ping @ojii
 
 **Feature requests**
+
 https://github.com/divio/django-cms/issues/943: ping
 
 https://github.com/divio/django-cms/issues/952
