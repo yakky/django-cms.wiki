@@ -18,6 +18,8 @@ https://github.com/divio/django-cms/issues/1238: Not a clear solution here. Disc
 
 https://github.com/divio/django-cms/issues/1125: Create testcase (actually https://github.com/divio/django-cms/issues/1087). Waiting for develop to settle to test again
 
+*https://github.com/divio/django-cms/issues/1221 (closed)*
+
 ### Should
 
 **Doables**
