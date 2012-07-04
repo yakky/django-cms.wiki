@@ -1,5 +1,9 @@
 ## Issues we're working on / watching
 
+https://github.com/divio/django-cms/issues/1336: Huge test problems with non-root CMS
+
+https://github.com/divio/django-cms/issues/1335: Same as above
+
 https://github.com/divio/django-cms/issues/1334: Easy picking / documentations
 
 **https://github.com/divio/django-cms/issues/1166: Multiple patches submitted. Frontend work needed**
