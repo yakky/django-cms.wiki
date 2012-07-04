@@ -1,5 +1,7 @@
 ## Issues we're working on / watching
 
+https://github.com/divio/django-cms/issues/1334: Easy picking / documentations
+
 **https://github.com/divio/django-cms/issues/1166: Multiple patches submitted. Frontend work needed**
 
 https://github.com/divio/django-cms/issues/1223: **Waiting for merge**
