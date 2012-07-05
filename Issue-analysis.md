@@ -20,7 +20,7 @@ https://github.com/divio/django-cms/issues/1310 : Testcase created / Review - te
 
 https://github.com/divio/django-cms/issues/1238 : Not a clear solution here. Discuss on IRC
 
-https://github.com/divio/django-cms/issues/1125 : Testcase created -Create testcase (actually https://github.com/divio/django-cms/issues/1087). Waiting for develop to settle to test again-
+https://github.com/divio/django-cms/issues/1125 : Testcase created *Create testcase (actually https://github.com/divio/django-cms/issues/1087). Waiting for develop to settle to test again*
 
 *https://github.com/divio/django-cms/issues/1221 (closed)*
 
