@@ -1,26 +1,24 @@
 ## Issues we're working on / watching
 
-https://github.com/divio/django-cms/issues/1336: Huge test problems with non-root CMS
+https://github.com/divio/django-cms/issues/1336 : Huge test problems with non-root CMS
 
-https://github.com/divio/django-cms/issues/1335: Same as above
+https://github.com/divio/django-cms/issues/1335 : Same as above
 
-https://github.com/divio/django-cms/issues/1334: Easy picking / documentations
+https://github.com/divio/django-cms/issues/1334 : Easy picking / documentations
 
-**https://github.com/divio/django-cms/issues/1166: Multiple patches submitted. Frontend work needed**
+**https://github.com/divio/django-cms/issues/1166 : Multiple patches submitted. Frontend work needed**
 
-https://github.com/divio/django-cms/issues/1223: **Waiting for merge**
+https://github.com/divio/django-cms/issues/1223 : **Waiting for merge**
 
-https://github.com/divio/django-cms/issues/1146: Patch reworked / **Waiting for merge**
+https://github.com/divio/django-cms/issues/1146 : Patch reworked / **Waiting for merge**
 
-https://github.com/divio/django-cms/issues/1179: Patch submitted (trivial) / **Waiting for merge**
+https://github.com/divio/django-cms/issues/1179 : Patch submitted (trivial) / **Waiting for merge**
 
-https://github.com/divio/django-cms/issues/1310: Testcase created / Review - test
+https://github.com/divio/django-cms/issues/1310 : Testcase created / Review - test
 
-https://github.com/divio/django-cms/issues/1310: Create testcase
+https://github.com/divio/django-cms/issues/1238 : Not a clear solution here. Discuss on IRC
 
-https://github.com/divio/django-cms/issues/1238: Not a clear solution here. Discuss on IRC
-
-https://github.com/divio/django-cms/issues/1125: Create testcase (actually https://github.com/divio/django-cms/issues/1087). Waiting for develop to settle to test again
+https://github.com/divio/django-cms/issues/1125 : Create testcase (actually https://github.com/divio/django-cms/issues/1087). Waiting for develop to settle to test again
 
 *https://github.com/divio/django-cms/issues/1221 (closed)*
 
