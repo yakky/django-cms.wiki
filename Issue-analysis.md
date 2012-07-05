@@ -1,6 +1,7 @@
 ## Issues we're working on / watching
 
 https://github.com/divio/django-cms/issues/1336 : Huge test problems with non-root CMS
+See also: http://dpaste.com/767749/ and http://dpaste.com/767750/ for a (failing) test different approach
 
 https://github.com/divio/django-cms/issues/1335 : Same as above
 
