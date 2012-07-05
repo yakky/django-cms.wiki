@@ -36,8 +36,6 @@ https://github.com/divio/django-cms/issues/1103: Ping + Test needed (I guess)
 
 https://github.com/divio/django-cms/pull/1112: Watch closely. Maybe test reworking needed
 
-https://github.com/divio/django-cms/pull/1125: Test needed
-
 https://github.com/divio/django-cms/issues/1133: Test needed
 
 **Watching**
