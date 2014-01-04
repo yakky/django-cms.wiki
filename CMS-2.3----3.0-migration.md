@@ -1,3 +1,5 @@
+## Settings migration
+
 ## Database migration
 
 Run migration commands:
@@ -10,3 +12,7 @@ Check configuration and data:
     $ python manage.py cms check
     $ python manage.py cms delete_orphaned_plugins
     $ python manage.py cms moderator on
+
+## Template migration
+
+1. Migrate header / footer and other common placeholders to static_placeholder (http://django-cms.readthedocs.org/en/develop/advanced/templatetags.html#static-placeholder)
