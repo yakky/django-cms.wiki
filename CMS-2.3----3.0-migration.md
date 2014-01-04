@@ -5,11 +5,14 @@
 Run migration commands:
 
     $ python manage.py syncdb
+    $ python manage.py migrate djangocms_text_ckeditor 0001 --fake
+    $ python manage.py migrate djangocms_twitter 0001 --fake
     $ python manage.py migrate
 
 Check configuration and data:
 
     $ python manage.py cms check
+    $ python manage.py cms fix-mptt
     $ python manage.py cms delete_orphaned_plugins
     $ python manage.py cms moderator on
 
