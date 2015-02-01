@@ -28,3 +28,18 @@ The basic items of a proper machine readable content factors are:
 
 django CMS has direct control only over the first five items, the rest depending on other applications or project architectural decisions.
 
+#### Page title
+
+This must be completely customisable and language dependent; maximum recommended length is 70 characters.
+
+#### Page description
+
+This must be completely customisable and language dependent; maximum recommended length is 150 characters.
+
+#### Sitemap
+
+The sitemap should represent the complete content structure for the entire website project; sitemaps can be either common for all the languages in the website or different ones for each language.
+
+#### Canonical URLs
+
+Each page 
